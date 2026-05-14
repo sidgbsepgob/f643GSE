@@ -1,0 +1,73 @@
+<!DOCTYPE HTML>
+
+<html>
+
+
+<!-- Mirrored from sidgb.sep.gob.mx/tramitesyservicios/ by HTTrack Website Copier/3.x [XR&CO'2014], Fri, 26 Dec 2025 21:07:38 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=UTF-8" /><!-- /Added by HTTrack -->
+<head>
+  <title>DGB,Consulta de Certificados Semielectrónicos del Acuerdo 286</title>
+</head>
+
+<body>
+    <script>
+    //         10        20        30        40        50        60        70        80        90
+    // 123456789-123456789-123456789-123456789-123456789-123456789-123456789-123456789-123456789-
+    // 0123456789-123456789-123456789-123456789-
+    //                                  
+    //                                  123456789-123456789-123456789-123456789-123456789-
+    // #!/verifica_certificado_publico/?var=Q0JQMjI0ODU3N0BDVVNKODMwNTA2SE1DUkxOMDM=
+    
+    //         10         20         30         40         50         60         70         80         90
+    // 0123456789-0123456789-0123456789-0123456789-0123456789-0123456789-0123456789-0123456789-0123456789-
+    // /tramitesyservicios/#!/verifica_certificado_publico?var=Q0JQMjI0ODU3N0BDVVNKODMwNTA2SE1DUkxOMDM=
+    function GetHash() {
+      return window.location.hash;
+    }
+
+    var javascript_hash = GetHash();
+    
+    if (javascript_hash.length > 0) { 
+    
+       //document.write("hash:->" + javascript_hash + "<br>");
+       //document.write("length:->" + javascript_hash.length.toString() + "<br><br>");
+
+      if (javascript_hash.length >= 37) {
+                       
+            param1 = javascript_hash.substring(0, 36);
+            param2 = javascript_hash.substring(36, javascript_hash.length);
+       
+            //document.write("param1:->" + param1 + "<br>");
+            //document.write("length:->" + param1.length.toString() + "<br><br>");
+
+            //document.write("param2:->" + param2 + "<br>");
+            //document.write("length:->" + param2.length.toString() + "<br><br>");
+
+            var compareValue = param1.localeCompare("#!/verifica_certificado_publico?var=");
+            //document.write("compare:->" + compareValue.toString() + "<br><br>");
+
+            if (compareValue  == 0) {
+                 //document.write("hash found:->" + param1 + param2 + "<br>");
+                 //var url = "busca.php?var=" + param2;
+                 //document.write("locate to:->" + url + "<br>");
+                 window.open("buscaa43d.html?var=" + param2 , "_self");
+            } //if (compareValue  == 0) {
+      } //if (javascript_hash.length >= 37) {
+      else {
+          //document.write("hash len to short:->(" + javascript_hash.lenghth.toString() + "<br>");
+           window.open("busca_folio.html", "_self");
+      }
+     }
+     else {
+        //document.write("no hashbang found:-><br>");
+        window.open("busca_folio.html", "_self");
+     }
+
+    //window.open("https://www.educative.io/", "_self");
+   </script>
+</body>
+
+
+<!-- Mirrored from sidgb.sep.gob.mx/tramitesyservicios/ by HTTrack Website Copier/3.x [XR&CO'2014], Fri, 26 Dec 2025 21:07:38 GMT -->
+</html>
+

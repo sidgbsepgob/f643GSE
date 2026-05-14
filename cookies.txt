@@ -1,0 +1,5 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+sidgb.sep.gob.mx	TRUE	/	FALSE	1999999999	PHPSESSID	iuvf20pd8sdrr4q9in2q68dftb
+sidgb.sep.gob.mx	TRUE	/	FALSE	1999999999	SameSite	Strict
+
